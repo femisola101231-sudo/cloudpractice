@@ -34,3 +34,13 @@ Contact
 Created by femisola101231-sudo  
 GitHub: https://github.com/femisola101231-sudo  
 LinkedIn: https://www.linkedin.com/in/oluwafemi-ogunfile-25155918b  
+
+AWS Progress Log
+
+- Created an IAM group (`cloud_guy`)
+- Created an IAM user (`Femisola101`)
+- Logged in with IAM user instead of root  
+  → This is an important best practice for cloud security and a milestone in building confidence with AWS.
+
+Next Goal: Launch an EC2 instance and connect via SSH for hands‑on practice.
+
